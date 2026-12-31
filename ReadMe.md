@@ -36,6 +36,10 @@ New working updated Tubi script.
 
 ☑️ https://raw.githubusercontent.com/BuddyChewChew/Tubi/refs/heads/main/tubi_playlist.m3u
 
+RakutenTV UK — IPTV Playlist & EPG
+
+☑️ https://raw.githubusercontent.com/BuddyChewChew/RakutenTV/refs/heads/main/playlist.m3u
+
 ---------------------------------------------
 
 🔗 **LINKS:**
