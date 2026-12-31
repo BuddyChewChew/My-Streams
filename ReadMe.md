@@ -38,11 +38,11 @@ RakutenTV UK —  Playlist & EPG
 
 TCL Playlist & EPG
 
-☑️ https://raw.githubusercontent.com/BuddyChewChew/tcl-playlist-generator/refs/heads/main/tcl.m3u8
+☑️  https://raw.githubusercontent.com/BuddyChewChew/tcl-playlist-generator/refs/heads/main/tcl.m3u8
 
 Airy TV Playlist & EPG
 
-https://raw.githubusercontent.com/BuddyChewChew/airy-playlist-generator/main/airy_channels.m3u
+☑️ https://raw.githubusercontent.com/BuddyChewChew/airy-playlist-generator/main/airy_channels.m3u
 
 Xumo Playlist and EPG
 
