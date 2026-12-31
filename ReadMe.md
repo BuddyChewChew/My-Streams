@@ -20,33 +20,33 @@
 
 Pluto, Samsung, Plex, Roku Channels ( With EPG ) 
 
-📡 https://github.com/BuddyChewChew/app-m3u-generator
+📡📺 https://github.com/BuddyChewChew/app-m3u-generator
 
 Australia Playlist & EPG
 
-📡 https://github.com/BuddyChewChew/nz
+📡📺 https://github.com/BuddyChewChew/nz
 
 ## PLAYLISTS:
 
 TUBI (New) Updated Playlist & EPG
 
-☑️ https://raw.githubusercontent.com/BuddyChewChew/Tubi/refs/heads/main/tubi_playlist.m3u
+📺 https://raw.githubusercontent.com/BuddyChewChew/Tubi/refs/heads/main/tubi_playlist.m3u
 
 RakutenTV UK —  Playlist & EPG
 
-☑️ https://raw.githubusercontent.com/BuddyChewChew/RakutenTV/refs/heads/main/playlist.m3u
+📺 https://raw.githubusercontent.com/BuddyChewChew/RakutenTV/refs/heads/main/playlist.m3u
 
 TCL Playlist & EPG
 
-☑️  https://raw.githubusercontent.com/BuddyChewChew/tcl-playlist-generator/refs/heads/main/tcl.m3u8
+📺  https://raw.githubusercontent.com/BuddyChewChew/tcl-playlist-generator/refs/heads/main/tcl.m3u8
 
 XUMO Playlist & EPG
 
-☑️ https://raw.githubusercontent.com/BuddyChewChew/xumo-playlist-generator/refs/heads/main/playlists/xumo_playlist.m3u
+📺 https://raw.githubusercontent.com/BuddyChewChew/xumo-playlist-generator/refs/heads/main/playlists/xumo_playlist.m3u
 
 Airy TV Playlist & EPG
 
-☑️ https://raw.githubusercontent.com/BuddyChewChew/airy-playlist-generator/main/airy_channels.m3u
+📺 https://raw.githubusercontent.com/BuddyChewChew/airy-playlist-generator/main/airy_channels.m3u
 
 ---------------------------------------------
 
