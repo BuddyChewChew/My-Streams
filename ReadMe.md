@@ -40,10 +40,13 @@ TCL Playlist & EPG
 
 ☑️  https://raw.githubusercontent.com/BuddyChewChew/tcl-playlist-generator/refs/heads/main/tcl.m3u8
 
+XUMO Playlist & EPG
+
+☑️ https://raw.githubusercontent.com/BuddyChewChew/xumo-playlist-generator/refs/heads/main/playlists/xumo_playlist.m3u
+
 Airy TV Playlist & EPG
 
 ☑️ https://raw.githubusercontent.com/BuddyChewChew/airy-playlist-generator/main/airy_channels.m3u
-
 
 ---------------------------------------------
 
