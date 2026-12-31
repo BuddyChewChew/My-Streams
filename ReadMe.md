@@ -20,11 +20,11 @@
 
 Pluto, Samsung, Plex, Roku Channels ( With EPG ) 
 
-📡📺 https://github.com/BuddyChewChew/app-m3u-generator
+✪ 📺 https://github.com/BuddyChewChew/app-m3u-generator
 
 Australia Playlist & EPG
 
-📡📺 https://github.com/BuddyChewChew/nz
+✪ 📺 https://github.com/BuddyChewChew/nz
 
 ## PLAYLISTS:
 
