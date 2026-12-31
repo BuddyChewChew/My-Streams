@@ -44,9 +44,7 @@ Airy TV Playlist & EPG
 
 ☑️ https://raw.githubusercontent.com/BuddyChewChew/airy-playlist-generator/main/airy_channels.m3u
 
-Xumo Playlist and EPG
 
-☑️ https://raw.githubusercontent.com/BuddyChewChew/xumo-playlist-generator/refs/heads/main/playlists/xumo_playlist.m3u
 ---------------------------------------------
 
 🔗 **LINKS:**
