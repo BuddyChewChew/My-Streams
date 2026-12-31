@@ -24,11 +24,17 @@
 
 ## 🏠 UPDATED PLAYLISTS AND REPOS:
 
-REPOS:
+## REPOS:
 
-☑️ Pluto, Samsung, Plex, Roku Channels ( With EPG ) 
+Pluto, Samsung, Plex, Roku Channels ( With EPG ) 
 
-https://github.com/BuddyChewChew/app-m3u-generator
+✅ https://github.com/BuddyChewChew/app-m3u-generator
+
+## PLAYLISTS:
+
+New working updated Tubi script.
+
+☑️ https://raw.githubusercontent.com/BuddyChewChew/Tubi/refs/heads/main/tubi_playlist.m3u
 
 ---------------------------------------------
 
