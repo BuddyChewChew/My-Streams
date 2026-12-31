@@ -24,13 +24,17 @@ Pluto, Samsung, Plex, Roku Channels ( With EPG )
 
 ## PLAYLISTS:
 
-New working updated Tubi script.
+New updated TUBI Playlist & EPG
 
 ☑️ https://raw.githubusercontent.com/BuddyChewChew/Tubi/refs/heads/main/tubi_playlist.m3u
 
-RakutenTV UK — IPTV Playlist & EPG
+RakutenTV UK —  Playlist & EPG
 
 ☑️ https://raw.githubusercontent.com/BuddyChewChew/RakutenTV/refs/heads/main/playlist.m3u
+
+TCL Playlist & EPG
+
+☑️ https://raw.githubusercontent.com/BuddyChewChew/tcl-playlist-generator/refs/heads/main/tcl.m3u8
 
 ---------------------------------------------
 
