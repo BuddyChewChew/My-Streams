@@ -18,7 +18,7 @@
 
 ## REPOS:
 
-Pluto, Samsung, Plex, Roku Channels Playlist & EPG (Multiple Services and Regions)
+Pluto, Samsung, Plex, Roku Playlist & EPG (Multiple Services and Regions)
 
 ✪ 📺 https://github.com/BuddyChewChew/app-m3u-generator
 
