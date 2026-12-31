@@ -22,7 +22,7 @@ Pluto, Samsung, Plex, Roku Channels ( With EPG )
 
 📡 https://github.com/BuddyChewChew/app-m3u-generator
 
-NZ Playlists
+Australia Playlist & EPG
 
 📡 https://github.com/BuddyChewChew/nz
 
