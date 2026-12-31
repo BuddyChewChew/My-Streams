@@ -22,10 +22,12 @@
 
 ---------------------------------------------
 
-## 🏠 REPO HOMEPAGE: MY REPOS
+## 🏠 UPDATED PLAYLISTS AND REPOS:
 
-💥 Buddy Live: https://github.com/BuddyChewChew/buddylive
-All of my playlists in one spot.
+REPOS:
+☑️ Pluto, Samsung, Plex, Roku Channels ( With EPG ) 
+
+https://github.com/BuddyChewChew/app-m3u-generator
 
 ---------------------------------------------
 
@@ -38,14 +40,12 @@ All of my playlists in one spot.
 🔵 **M3U PLAYLIST**
 - `iptv-org` [Multiple Playlists](https://github.com/iptv-org/iptv)
 - `apsattv` [Multiple Playlists](https://apsattv.com/streams.html)
-- `adultswim` [Playlist](https://raw.githubusercontent.com/iptv-org/iptv/refs/heads/master/streams/us_adultswim.m3u)
-- `tvpass.org` [Playlist](https://tvpass.org/playlist/m3u) From: tvpass.org
 
 🔵 **EPGS**
 - `www.bevy.be` [Multiple Epg](https://www.bevy.be/epg-guide/)
 - `acidjesuz` [Multiple Epg](https://github.com/acidjesuz/EPGTalk)
 - `epgshare01` [Multiple Epg](https://epgshare01.online/epgshare01)
-- `i.mjh.nz` [Multiple Epg](https://github.com/matthuisman/i.mjh.nz/) Plex, SamsungTVPlus, Pluto, Stirr, Roku and more.
+- `i.mjh.nz` [Multiple Epg](https://github.com/matthuisman/i.mjh.nz/) Plex, SamsungTVPlus, Pluto, Roku and more.
 
 
 ---------------------------------------------
