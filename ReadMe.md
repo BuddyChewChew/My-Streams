@@ -28,23 +28,23 @@ Australia Playlist & EPG
 
 ## PLAYLISTS:
 
-TUBI —  (New) Updated Playlist & EPG
+TUBI — (New) Updated Playlist & EPG
 
 📺 https://raw.githubusercontent.com/BuddyChewChew/Tubi/refs/heads/main/tubi_playlist.m3u
 
-RakutenTV UK —  Playlist & EPG
+RakutenTV UK — Playlist & EPG
 
 📺 https://raw.githubusercontent.com/BuddyChewChew/RakutenTV/refs/heads/main/playlist.m3u
 
-TCL —  Playlist & EPG
+TCL — Playlist & EPG
 
 📺  https://raw.githubusercontent.com/BuddyChewChew/tcl-playlist-generator/refs/heads/main/tcl.m3u8
 
-XUMO —  Playlist & EPG
+XUMO — Playlist & EPG
 
 📺 https://raw.githubusercontent.com/BuddyChewChew/xumo-playlist-generator/refs/heads/main/playlists/xumo_playlist.m3u
 
-Airy TV —  Playlist & EPG
+Airy TV  — Playlist & EPG
 
 📺 https://raw.githubusercontent.com/BuddyChewChew/airy-playlist-generator/main/airy_channels.m3u
 
