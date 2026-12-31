@@ -28,7 +28,7 @@ Australia Playlist & EPG
 
 ## PLAYLISTS:
 
-New updated TUBI Playlist & EPG
+TUBI (New) Updated Playlist & EPG
 
 ☑️ https://raw.githubusercontent.com/BuddyChewChew/Tubi/refs/heads/main/tubi_playlist.m3u
 
