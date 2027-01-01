@@ -48,6 +48,10 @@ Airy TV  — Playlist & EPG
 
 📺 https://raw.githubusercontent.com/BuddyChewChew/airy-playlist-generator/main/airy_channels.m3u
 
+LG TV (US)  — Playlist & EPG
+
+📺 https://raw.githubusercontent.com/BuddyChewChew/fast-channels/refs/heads/main/lg/lg-channels.m3u
+
 ---------------------------------------------
 
 🔗 **LINKS:**
