@@ -52,6 +52,10 @@ LG TV (US)  — Playlist & EPG
 
 📺 https://raw.githubusercontent.com/BuddyChewChew/fast-channels/refs/heads/main/lg/lg-channels.m3u
 
+LOCALNOW TV (NY,NY)  — Playlist & EPG
+
+📺 https://raw.githubusercontent.com/BuddyChewChew/fast-channels/refs/heads/main/localnow/localnow.m3u
+
 ---------------------------------------------
 
 🔗 **LINKS:**
