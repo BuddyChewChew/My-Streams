@@ -22,6 +22,10 @@ Pluto, Samsung, Plex, Roku Playlist & EPG (Multiple Services and Regions)
 
 ✪ 📺 https://github.com/BuddyChewChew/app-m3u-generator
 
+LG TV Playlist & EPG (Multiple Services and Regions)
+
+✪ 📺 https://github.com/BuddyChewChew/lg-playlist-generator
+
 Australia Playlist & EPG (Multiple Services)
 
 ✪ 📺 https://github.com/BuddyChewChew/nz
@@ -47,10 +51,6 @@ XUMO — Playlist & EPG
 Airy TV  — Playlist & EPG
 
 📺 https://raw.githubusercontent.com/BuddyChewChew/airy-playlist-generator/main/airy_channels.m3u
-
-LG TV (US)  — Playlist & EPG
-
-📺 https://raw.githubusercontent.com/BuddyChewChew/fast-channels/refs/heads/main/lg/lg-channels.m3u
 
 LOCALNOW TV (NY,NY)  — Playlist & EPG
 
